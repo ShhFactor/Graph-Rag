@@ -1,0 +1,27 @@
+{
+  "document": {
+    "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+    "filename": "resume.pdf",
+    "title": "Arav Sharma - Software Engineer Resume",
+    "author": "Arav Sharma",
+    "total_pages": 1,
+    "pages": [
+      {
+        "page_number": 1,
+        "text": "ADITYA RADHAKRISHNA\n Bengaluru, India | +91 9972682020 | adityanucler@gmail.com\n linkedin.com/in/aditya\n\nPROFESSIONAL SUMMARY\nFinal-year Computer Science student at MS Ramaiah Institute of Technology (B.E., 2027) targeting software engineering\nroles. Built a FastAPI service that reconciles conflicting location data, backed by 39 automated tests and CI, and co-\ndesigned a privacy-first delivery system inspired by onion routing.\n\nEDUCATION\nMS Ramaiah Institute of Technology\nBachelor of Engineering in Computer Science\n2023 - 2027\nRelevant Coursework: Data Structures and Algorithms, Operating Systems, DBMS, Computer Networks, Object-Oriented\nDesign, Software Engineering, Cloud Computing.\n\nOxford PU College\nPre-University Cource (PUC)\n2023 | 74%\n\nThe Brigade School\nSecondary Education (Class X) [ICSE]\n2021 | 84%\n\nTECHNICAL SKILLS\nLanguages: Python, C, C++, SQL\nFrontend: React, Next.js, HTML5, CSS3, Tailwind CSS, Redux\nBackend: Node.js, Express, Spring Boot, REST APIs, JWT / OAuth 2.0, Microservices basics\nDatabases: PostgreSQL, MySQL, MongoDB, Redis\nTools and DevOps: Git, GitHub Actions (CI/CD), Docker, Linux, Postman, AWS (EC2, S3, RDS), Jira\nCore CS: Data Structures, Algorithms, OOP, System Design fundamentals, Unit Testing (JUnit, Jest)\n\nPROJECTS\nPlace Data Service Github | Python, FastAPI, SQLite, GitHub Actions, Docker\n Built a FastAPI service that gives AI agents trustworthy location data, reconciling conflicting sources and detecting\n duplicates and stale records.\n Added confidence scoring and graceful fallbacks so the API stays usable when data sources disagree or fail.\n Wrote 39 pytest tests with isolated databases, set up GitHub Actions CI across Python 3.11 to 3.13, and containerized\n the app with Docker.\nBlackbox Logistics | Python, NumPy, GitHub Actions, MongoDB\n Designed a privacy-focused delivery system where each package passes through 3 drivers, so no single driver knows\n both the seller and the buyer (similar to onion routing)."
+      }
+    ]
+  },
+  "chunks": [
+    {
+      "chunk_id": "9885c644786d6b5ef52868f1fbd50051a27ffed3316ab8f48f0378b3d16b12d5",
+      "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+      "page_number": 1,
+      "chunk_index": 0,
+      "text": "ADITYA RADHAKRISHNA Bengaluru, India | +91 9972682020 | adityanucler@gmail.com linkedin.com/in/aditya PROFESSIONAL SUMMARY Final-year Computer Science student at MS Ramaiah Institute of Technology (B.E., 2027) targeting software engineering roles. Built a FastAPI service that reconciles conflicting location data, backed by 39 automated tests and CI, and co- designed a privacy-first delivery system inspired by onion routing. EDUCATION MS Ramaiah Institute of Technology Bachelor of Engineering in Computer Science 2023 - 2027 Relevant Coursework: Data Structures and Algorithms, Operating Systems, DBMS, Computer Networks, Object-Oriented Design, Software Engineering, Cloud Computing. Oxford PU College Pre-University Cource (PUC) 2023 | 74% The Brigade School Secondary Education (Class X) [ICSE] 2021 | 84% TECHNICAL SKILLS Languages: Python, C, C++, SQL Frontend: React, Next.js, HTML5, CSS3, Tailwind CSS, Redux Backend: Node.js, Express, Spring Boot, REST APIs, JWT / OAuth 2.0, Microservices basics Databases: PostgreSQL, MySQL, MongoDB, Redis Tools and DevOps: Git, GitHub Actions (CI/CD), Docker, Linux, Postman, AWS (EC2, S3, RDS), Jira Core CS: Data Structures, Algorithms, OOP, System Design fundamentals, Unit Testing (JUnit, Jest) PROJECTS Place Data Service Github | Python, FastAPI, SQLite, GitHub Actions, Docker Built a FastAPI service that gives AI agents trustworthy location data, reconciling conflicting sources and detecting duplicates and stale records. Added confidence scoring and graceful fallbacks so the API stays usable when data sources disagree or fail. Wrote 39 pytest tests with isolated databases, set up GitHub Actions CI across Python 3.11 to 3.13, and containerized the app with Docker. Blackbox Logistics | Python, NumPy, GitHub Actions, MongoDB Designed a privacy-focused delivery system where each package passes through 3 drivers, so no single driver knows both the seller and the buyer (similar to onion routing).",
+      "word_count": 275,
+      "start_word": 0,
+      "end_word": 275
+    }
+  ]
+}

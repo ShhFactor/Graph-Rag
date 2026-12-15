@@ -1,0 +1,2440 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "name": "Renewable Energy Orchestrator",
+      "entity_type": "System",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788"
+        }
+      ],
+      "id": "renewable energy orchestrator"
+    },
+    {
+      "name": "TOU tariffs",
+      "entity_type": "MarketCondition",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788"
+        }
+      ],
+      "id": "tou tariffs"
+    },
+    {
+      "name": "EV load",
+      "entity_type": "EnergyLoad",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788"
+        }
+      ],
+      "id": "ev load"
+    },
+    {
+      "name": "monthly peak demand charges",
+      "entity_type": "MarketCondition",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788"
+        }
+      ],
+      "id": "monthly peak demand charges"
+    },
+    {
+      "name": "Point forecasting",
+      "entity_type": "ForecastingMethod",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788"
+        }
+      ],
+      "id": "point forecasting"
+    },
+    {
+      "name": "closed-loop MPC",
+      "entity_type": "ControlMethod",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788"
+        },
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "134396405f552fc9cbc55a3d0046fcfc58c7542b635d1d04b1fabfdcffe00684"
+        },
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2"
+        }
+      ],
+      "id": "closed-loop mpc"
+    },
+    {
+      "name": "receding horizon",
+      "entity_type": "ControlMethod",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788"
+        }
+      ],
+      "id": "receding horizon"
+    },
+    {
+      "name": "operator-facing LLM",
+      "entity_type": "System",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788"
+        }
+      ],
+      "id": "operator-facing llm"
+    },
+    {
+      "name": "XGBoost",
+      "entity_type": "algorithm",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "4c43cde6d4ecad403d5a0e027acd84caebb5972eb5f222f24b72ee5be6550878"
+        }
+      ],
+      "id": "xgboost"
+    },
+    {
+      "name": "solar",
+      "entity_type": "application",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "4c43cde6d4ecad403d5a0e027acd84caebb5972eb5f222f24b72ee5be6550878"
+        }
+      ],
+      "id": "solar"
+    },
+    {
+      "name": "building framework",
+      "entity_type": "application",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "4c43cde6d4ecad403d5a0e027acd84caebb5972eb5f222f24b72ee5be6550878"
+        }
+      ],
+      "id": "building framework"
+    },
+    {
+      "name": "EV",
+      "entity_type": "technology",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "4c43cde6d4ecad403d5a0e027acd84caebb5972eb5f222f24b72ee5be6550878"
+        }
+      ],
+      "id": "ev"
+    },
+    {
+      "name": "ACN",
+      "entity_type": "dataset",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "4c43cde6d4ecad403d5a0e027acd84caebb5972eb5f222f24b72ee5be6550878"
+        },
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "df257c06d8c9bc0d10b3d166462888a6816d67aa7238e67cc472594e4c3b83d2"
+        }
+      ],
+      "id": "acn"
+    },
+    {
+      "name": "large language models",
+      "entity_type": "technology",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "4c43cde6d4ecad403d5a0e027acd84caebb5972eb5f222f24b72ee5be6550878"
+        }
+      ],
+      "id": "large language models"
+    },
+    {
+      "name": "Conformal prediction",
+      "entity_type": "method",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "4c43cde6d4ecad403d5a0e027acd84caebb5972eb5f222f24b72ee5be6550878"
+        }
+      ],
+      "id": "conformal prediction"
+    },
+    {
+      "name": "Index Terms",
+      "entity_type": "category",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "4c43cde6d4ecad403d5a0e027acd84caebb5972eb5f222f24b72ee5be6550878"
+        }
+      ],
+      "id": "index terms"
+    },
+    {
+      "name": "GenAI explanation layer solver",
+      "entity_type": "system",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "1e7be2d2ab76a1eb3d98f9832fab201efff8a2e96edd5fd61442cdd42d1257eb"
+        }
+      ],
+      "id": "genai explanation layer solver"
+    },
+    {
+      "name": "forecasted values",
+      "entity_type": "data",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "1e7be2d2ab76a1eb3d98f9832fab201efff8a2e96edd5fd61442cdd42d1257eb"
+        }
+      ],
+      "id": "forecasted values"
+    },
+    {
+      "name": "schedule",
+      "entity_type": "process",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "1e7be2d2ab76a1eb3d98f9832fab201efff8a2e96edd5fd61442cdd42d1257eb"
+        }
+      ],
+      "id": "schedule"
+    },
+    {
+      "name": "penalties",
+      "entity_type": "outcome",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "1e7be2d2ab76a1eb3d98f9832fab201efff8a2e96edd5fd61442cdd42d1257eb"
+        }
+      ],
+      "id": "penalties"
+    },
+    {
+      "name": "transformer",
+      "entity_type": "technology",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "1e7be2d2ab76a1eb3d98f9832fab201efff8a2e96edd5fd61442cdd42d1257eb"
+        }
+      ],
+      "id": "transformer"
+    },
+    {
+      "name": "constraint satisfaction",
+      "entity_type": "process",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "1e7be2d2ab76a1eb3d98f9832fab201efff8a2e96edd5fd61442cdd42d1257eb"
+        }
+      ],
+      "id": "constraint satisfaction"
+    },
+    {
+      "name": "uncertainty set",
+      "entity_type": "data",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "1e7be2d2ab76a1eb3d98f9832fab201efff8a2e96edd5fd61442cdd42d1257eb"
+        }
+      ],
+      "id": "uncertainty set"
+    },
+    {
+      "name": "minimax formulations",
+      "entity_type": "process",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 1,
+          "chunk_id": "1e7be2d2ab76a1eb3d98f9832fab201efff8a2e96edd5fd61442cdd42d1257eb"
+        }
+      ],
+      "id": "minimax formulations"
+    },
+    {
+      "name": "2017-01-01",
+      "entity_type": "start_date",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "5159a7e0ac653ae6aaf4fb4eeb79f576dd999cf229b3b5e31954b7407ec7dde8"
+        }
+      ],
+      "id": "2017-01-01"
+    },
+    {
+      "name": "2026-01-01",
+      "entity_type": "end_date",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "5159a7e0ac653ae6aaf4fb4eeb79f576dd999cf229b3b5e31954b7407ec7dde8"
+        }
+      ],
+      "id": "2026-01-01"
+    },
+    {
+      "name": "Aug 26, 2024",
+      "entity_type": "start_date",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "5159a7e0ac653ae6aaf4fb4eeb79f576dd999cf229b3b5e31954b7407ec7dde8"
+        }
+      ],
+      "id": "aug 26, 2024"
+    },
+    {
+      "name": "Jan C. Simulation-Based Microgrid Benchmark 1, 2026",
+      "entity_type": "benchmark",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "5159a7e0ac653ae6aaf4fb4eeb79f576dd999cf229b3b5e31954b7407ec7dde8"
+        }
+      ],
+      "id": "jan c. simulation-based microgrid benchmark 1, 2026"
+    },
+    {
+      "name": "San Jose, CA",
+      "entity_type": "location",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "5159a7e0ac653ae6aaf4fb4eeb79f576dd999cf229b3b5e31954b7407ec7dde8"
+        }
+      ],
+      "id": "san jose, ca"
+    },
+    {
+      "name": "Construction of Data Genome 2 (Office_Abigail)",
+      "entity_type": "dataset",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "5159a7e0ac653ae6aaf4fb4eeb79f576dd999cf229b3b5e31954b7407ec7dde8"
+        }
+      ],
+      "id": "construction of data genome 2 (office_abigail)"
+    },
+    {
+      "name": "BESS",
+      "entity_type": "component",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "5159a7e0ac653ae6aaf4fb4eeb79f576dd999cf229b3b5e31954b7407ec7dde8"
+        }
+      ],
+      "id": "bess"
+    },
+    {
+      "name": "PV",
+      "entity_type": "component",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "5159a7e0ac653ae6aaf4fb4eeb79f576dd999cf229b3b5e31954b7407ec7dde8"
+        }
+      ],
+      "id": "pv"
+    },
+    {
+      "name": "QUANTIFICATION2020",
+      "entity_type": "date",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "f9ff89e18e9012c9db8876ba3ba3c61495b9aaeb5c4b08044180909e99ae3182"
+        }
+      ],
+      "id": "quantification2020"
+    },
+    {
+      "name": "2021",
+      "entity_type": "year",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "f9ff89e18e9012c9db8876ba3ba3c61495b9aaeb5c4b08044180909e99ae3182"
+        }
+      ],
+      "id": "2021"
+    },
+    {
+      "name": "2,545",
+      "entity_type": "count",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "f9ff89e18e9012c9db8876ba3ba3c61495b9aaeb5c4b08044180909e99ae3182"
+        }
+      ],
+      "id": "2,545"
+    },
+    {
+      "name": "2,196",
+      "entity_type": "count",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "f9ff89e18e9012c9db8876ba3ba3c61495b9aaeb5c4b08044180909e99ae3182"
+        }
+      ],
+      "id": "2,196"
+    },
+    {
+      "name": "52,505",
+      "entity_type": "count",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "f9ff89e18e9012c9db8876ba3ba3c61495b9aaeb5c4b08044180909e99ae3182"
+        }
+      ],
+      "id": "52,505"
+    },
+    {
+      "name": "29,601",
+      "entity_type": "count",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "f9ff89e18e9012c9db8876ba3ba3c61495b9aaeb5c4b08044180909e99ae3182"
+        }
+      ],
+      "id": "29,601"
+    },
+    {
+      "name": "24,904",
+      "entity_type": "count",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "f9ff89e18e9012c9db8876ba3ba3c61495b9aaeb5c4b08044180909e99ae3182"
+        }
+      ],
+      "id": "24,904"
+    },
+    {
+      "name": "2,184",
+      "entity_type": "count",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "f9ff89e18e9012c9db8876ba3ba3c61495b9aaeb5c4b08044180909e99ae3182"
+        }
+      ],
+      "id": "2,184"
+    },
+    {
+      "name": "1 - α",
+      "entity_type": "threshold",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "21f2cd5a6ef72b19f8a729ae152faa90f43f763076869a4c104026fa963c2101"
+        }
+      ],
+      "id": "1 - α"
+    },
+    {
+      "name": "kW",
+      "entity_type": "unit",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "21f2cd5a6ef72b19f8a729ae152faa90f43f763076869a4c104026fa963c2101"
+        }
+      ],
+      "id": "kw"
+    },
+    {
+      "name": "MW",
+      "entity_type": "unit",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "21f2cd5a6ef72b19f8a729ae152faa90f43f763076869a4c104026fa963c2101"
+        }
+      ],
+      "id": "mw"
+    },
+    {
+      "name": "3,276",
+      "entity_type": "count",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "21f2cd5a6ef72b19f8a729ae152faa90f43f763076869a4c104026fa963c2101"
+        }
+      ],
+      "id": "3,276"
+    },
+    {
+      "name": "500 kWh",
+      "entity_type": "capacity",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "21f2cd5a6ef72b19f8a729ae152faa90f43f763076869a4c104026fa963c2101"
+        }
+      ],
+      "id": "500 kwh"
+    },
+    {
+      "name": "CALCE battery",
+      "entity_type": "component",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "21f2cd5a6ef72b19f8a729ae152faa90f43f763076869a4c104026fa963c2101"
+        }
+      ],
+      "id": "calce battery"
+    },
+    {
+      "name": "cell-balancing models",
+      "entity_type": "model",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "21f2cd5a6ef72b19f8a729ae152faa90f43f763076869a4c104026fa963c2101"
+        }
+      ],
+      "id": "cell-balancing models"
+    },
+    {
+      "name": "parquet",
+      "entity_type": "file_format",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 2,
+          "chunk_id": "21f2cd5a6ef72b19f8a729ae152faa90f43f763076869a4c104026fa963c2101"
+        }
+      ],
+      "id": "parquet"
+    },
+    {
+      "name": "Fig. 4",
+      "entity_type": "figure",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "df257c06d8c9bc0d10b3d166462888a6816d67aa7238e67cc472594e4c3b83d2"
+        }
+      ],
+      "id": "fig. 4"
+    },
+    {
+      "name": "PVDAQ",
+      "entity_type": "domain",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "df257c06d8c9bc0d10b3d166462888a6816d67aa7238e67cc472594e4c3b83d2"
+        }
+      ],
+      "id": "pvdaq"
+    },
+    {
+      "name": "BDG2",
+      "entity_type": "domain",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "df257c06d8c9bc0d10b3d166462888a6816d67aa7238e67cc472594e4c3b83d2"
+        }
+      ],
+      "id": "bdg2"
+    },
+    {
+      "name": "HiGHS",
+      "entity_type": "software",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "df257c06d8c9bc0d10b3d166462888a6816d67aa7238e67cc472594e4c3b83d2"
+        }
+      ],
+      "id": "highs"
+    },
+    {
+      "name": "Pyomo",
+      "entity_type": "software",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "df257c06d8c9bc0d10b3d166462888a6816d67aa7238e67cc472594e4c3b83d2"
+        }
+      ],
+      "id": "pyomo"
+    },
+    {
+      "name": "24",
+      "entity_type": "number",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "df257c06d8c9bc0d10b3d166462888a6816d67aa7238e67cc472594e4c3b83d2"
+        }
+      ],
+      "id": "24"
+    },
+    {
+      "name": "23",
+      "entity_type": "number",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "df257c06d8c9bc0d10b3d166462888a6816d67aa7238e67cc472594e4c3b83d2"
+        }
+      ],
+      "id": "23"
+    },
+    {
+      "name": "Dt",
+      "entity_type": "variable",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "22637941fd4ae9480b460b197f0b8dadae2c579de784b41c2cd38e15e02d9b4e"
+        }
+      ],
+      "id": "dt"
+    },
+    {
+      "name": "𝐸୫୧୬",
+      "entity_type": "variable",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "22637941fd4ae9480b460b197f0b8dadae2c579de784b41c2cd38e15e02d9b4e"
+        }
+      ],
+      "id": "𝐸୫୧୬"
+    },
+    {
+      "name": "𝐸௧",
+      "entity_type": "variable",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "22637941fd4ae9480b460b197f0b8dadae2c579de784b41c2cd38e15e02d9b4e"
+        }
+      ],
+      "id": "𝐸௧"
+    },
+    {
+      "name": "𝐸୫ୟ୶",
+      "entity_type": "variable",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "22637941fd4ae9480b460b197f0b8dadae2c579de784b41c2cd38e15e02d9b4e"
+        }
+      ],
+      "id": "𝐸୫ୟ୶"
+    },
+    {
+      "name": "𝐸ଶଷ",
+      "entity_type": "variable",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "22637941fd4ae9480b460b197f0b8dadae2c579de784b41c2cd38e15e02d9b4e"
+        }
+      ],
+      "id": "𝐸ଶଷ"
+    },
+    {
+      "name": "𝐸୲ୣ୰୫୧୬ୟ୪",
+      "entity_type": "variable",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "22637941fd4ae9480b460b197f0b8dadae2c579de784b41c2cd38e15e02d9b4e"
+        }
+      ],
+      "id": "𝐸୲ୣ୰୫୧୬ୟ୪"
+    },
+    {
+      "name": "𝑃ୡ୦,௧",
+      "entity_type": "variable",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "22637941fd4ae9480b460b197f0b8dadae2c579de784b41c2cd38e15e02d9b4e"
+        }
+      ],
+      "id": "𝑃ୡ୦,௧"
+    },
+    {
+      "name": "𝑃୰ୟ୲ୣୢ",
+      "entity_type": "variable",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 3,
+          "chunk_id": "22637941fd4ae9480b460b197f0b8dadae2c579de784b41c2cd38e15e02d9b4e"
+        }
+      ],
+      "id": "𝑃୰ୟ୲ୣୢ"
+    },
+    {
+      "name": "Execution Policy Disparity",
+      "entity_type": "Concept",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "134396405f552fc9cbc55a3d0046fcfc58c7542b635d1d04b1fabfdcffe00684"
+        }
+      ],
+      "id": "execution policy disparity"
+    },
+    {
+      "name": "degradation cost",
+      "entity_type": "Concept",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "134396405f552fc9cbc55a3d0046fcfc58c7542b635d1d04b1fabfdcffe00684"
+        }
+      ],
+      "id": "degradation cost"
+    },
+    {
+      "name": "Open-loop day-ahead controllers",
+      "entity_type": "Concept",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "134396405f552fc9cbc55a3d0046fcfc58c7542b635d1d04b1fabfdcffe00684"
+        }
+      ],
+      "id": "open-loop day-ahead controllers"
+    },
+    {
+      "name": "soft grid balancing",
+      "entity_type": "Concept",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "134396405f552fc9cbc55a3d0046fcfc58c7542b635d1d04b1fabfdcffe00684"
+        }
+      ],
+      "id": "soft grid balancing"
+    },
+    {
+      "name": "500 kW cap",
+      "entity_type": "Concept",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "134396405f552fc9cbc55a3d0046fcfc58c7542b635d1d04b1fabfdcffe00684"
+        }
+      ],
+      "id": "500 kw cap"
+    },
+    {
+      "name": "MPC",
+      "entity_type": "Concept",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "134396405f552fc9cbc55a3d0046fcfc58c7542b635d1d04b1fabfdcffe00684"
+        }
+      ],
+      "id": "mpc"
+    },
+    {
+      "name": "Day-ahead MILP",
+      "entity_type": "Concept",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "134396405f552fc9cbc55a3d0046fcfc58c7542b635d1d04b1fabfdcffe00684"
+        }
+      ],
+      "id": "day-ahead milp"
+    },
+    {
+      "name": "Day 16",
+      "entity_type": "Time",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d"
+        },
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa"
+        }
+      ],
+      "id": "day 16"
+    },
+    {
+      "name": "Deterministic MPC",
+      "entity_type": "System",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d"
+        }
+      ],
+      "id": "deterministic mpc"
+    },
+    {
+      "name": "Robust MPC",
+      "entity_type": "System",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d"
+        },
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "1c09cf2c291ac54ce8c093b305bdc7e820cdcdd63eef0a3258d4789da7b493cb"
+        }
+      ],
+      "id": "robust mpc"
+    },
+    {
+      "name": "Energy Consumption",
+      "entity_type": "Cost Type",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d"
+        }
+      ],
+      "id": "energy consumption"
+    },
+    {
+      "name": "Demand",
+      "entity_type": "Cost Type",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d"
+        }
+      ],
+      "id": "demand"
+    },
+    {
+      "name": "Degradation",
+      "entity_type": "Cost Type",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d"
+        }
+      ],
+      "id": "degradation"
+    },
+    {
+      "name": "Shedding",
+      "entity_type": "Action",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d"
+        }
+      ],
+      "id": "shedding"
+    },
+    {
+      "name": "90.24 kWh",
+      "entity_type": "Energy",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d"
+        }
+      ],
+      "id": "90.24 kwh"
+    },
+    {
+      "name": "535.34 kW",
+      "entity_type": "Demand",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d"
+        }
+      ],
+      "id": "535.34 kw"
+    },
+    {
+      "name": "Receding Horizon (Hard)",
+      "entity_type": "Algorithm",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "1c09cf2c291ac54ce8c093b305bdc7e820cdcdd63eef0a3258d4789da7b493cb"
+        }
+      ],
+      "id": "receding horizon (hard)"
+    },
+    {
+      "name": "500 kW",
+      "entity_type": "Capacitance",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "1c09cf2c291ac54ce8c093b305bdc7e820cdcdd63eef0a3258d4789da7b493cb"
+        }
+      ],
+      "id": "500 kw"
+    },
+    {
+      "name": "100/kWh",
+      "entity_type": "Price",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 4,
+          "chunk_id": "1c09cf2c291ac54ce8c093b305bdc7e820cdcdd63eef0a3258d4789da7b493cb"
+        }
+      ],
+      "id": "100/kwh"
+    },
+    {
+      "name": "B. Conformal Dispatch Ablation",
+      "entity_type": "Experiment",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa"
+        }
+      ],
+      "id": "b. conformal dispatch ablation"
+    },
+    {
+      "name": "Fixed 15% Reserve MPC",
+      "entity_type": "MPC",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa"
+        }
+      ],
+      "id": "fixed 15% reserve mpc"
+    },
+    {
+      "name": "Static Conformal MPC",
+      "entity_type": "MPC",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa"
+        }
+      ],
+      "id": "static conformal mpc"
+    },
+    {
+      "name": "Rolling Conformal MPC",
+      "entity_type": "MPC",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa"
+        }
+      ],
+      "id": "rolling conformal mpc"
+    },
+    {
+      "name": "Static",
+      "entity_type": "MPC",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa"
+        }
+      ],
+      "id": "static"
+    },
+    {
+      "name": "IID",
+      "entity_type": "Statistical Method",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa"
+        }
+      ],
+      "id": "iid"
+    },
+    {
+      "name": "HAC",
+      "entity_type": "Statistical Method",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa"
+        }
+      ],
+      "id": "hac"
+    },
+    {
+      "name": "robust scenarios",
+      "entity_type": "context",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2"
+        }
+      ],
+      "id": "robust scenarios"
+    },
+    {
+      "name": "Pch,t,s",
+      "entity_type": "variable",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2"
+        }
+      ],
+      "id": "pch,t,s"
+    },
+    {
+      "name": "fault-injection suite",
+      "entity_type": "method",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2"
+        }
+      ],
+      "id": "fault-injection suite"
+    },
+    {
+      "name": "shared_schedule",
+      "entity_type": "schedule",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2"
+        }
+      ],
+      "id": "shared_schedule"
+    },
+    {
+      "name": "anticipativity",
+      "entity_type": "property",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2"
+        }
+      ],
+      "id": "anticipativity"
+    },
+    {
+      "name": "Pydantic validation",
+      "entity_type": "method",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2"
+        }
+      ],
+      "id": "pydantic validation"
+    },
+    {
+      "name": "unit tests",
+      "entity_type": "test",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 5,
+          "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2"
+        }
+      ],
+      "id": "unit tests"
+    },
+    {
+      "name": "Ablation 5",
+      "entity_type": "Experiment",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "716f822279c93754e7f0afb0f38ecc1389807d28d9757bc2e1fa07331a4b3442"
+        }
+      ],
+      "id": "ablation 5"
+    },
+    {
+      "name": "Ablation 6",
+      "entity_type": "Experiment",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "716f822279c93754e7f0afb0f38ecc1389807d28d9757bc2e1fa07331a4b3442"
+        }
+      ],
+      "id": "ablation 6"
+    },
+    {
+      "name": "API Test 7",
+      "entity_type": "Test",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "716f822279c93754e7f0afb0f38ecc1389807d28d9757bc2e1fa07331a4b3442"
+        }
+      ],
+      "id": "api test 7"
+    },
+    {
+      "name": "Parisio",
+      "entity_type": "Author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "716f822279c93754e7f0afb0f38ecc1389807d28d9757bc2e1fa07331a4b3442"
+        }
+      ],
+      "id": "parisio"
+    },
+    {
+      "name": "Rikos",
+      "entity_type": "Author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "716f822279c93754e7f0afb0f38ecc1389807d28d9757bc2e1fa07331a4b3442"
+        }
+      ],
+      "id": "rikos"
+    },
+    {
+      "name": "Glielmo",
+      "entity_type": "Author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "716f822279c93754e7f0afb0f38ecc1389807d28d9757bc2e1fa07331a4b3442"
+        }
+      ],
+      "id": "glielmo"
+    },
+    {
+      "name": "DISCUSSION, THREATS TO VALIDITY, and approach to microgrid operation optimization",
+      "entity_type": "Publication",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "716f822279c93754e7f0afb0f38ecc1389807d28d9757bc2e1fa07331a4b3442"
+        }
+      ],
+      "id": "discussion, threats to validity, and approach to microgrid operation optimization"
+    },
+    {
+      "name": "IEEE Trans. Control LIMITATIONS Syst. Technol.",
+      "entity_type": "Journal",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "716f822279c93754e7f0afb0f38ecc1389807d28d9757bc2e1fa07331a4b3442"
+        }
+      ],
+      "id": "ieee trans. control limitations syst. technol."
+    },
+    {
+      "name": "IEEE Trans. Smart Grid",
+      "entity_type": "Journal",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "a008230e3141dc06f32dd700a9a6471135120338102fa3976b627c697dabf740"
+        }
+      ],
+      "id": "ieee trans. smart grid"
+    },
+    {
+      "name": "vol. 27",
+      "entity_type": "Volume",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "a008230e3141dc06f32dd700a9a6471135120338102fa3976b627c697dabf740"
+        }
+      ],
+      "id": "vol. 27"
+    },
+    {
+      "name": "Linear efficiency & fixed degradation",
+      "entity_type": "Title",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "a008230e3141dc06f32dd700a9a6471135120338102fa3976b627c697dabf740"
+        }
+      ],
+      "id": "linear efficiency & fixed degradation"
+    },
+    {
+      "name": "H. Liang",
+      "entity_type": "Author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "a008230e3141dc06f32dd700a9a6471135120338102fa3976b627c697dabf740"
+        }
+      ],
+      "id": "h. liang"
+    },
+    {
+      "name": "A. K. Tamang",
+      "entity_type": "Author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "a008230e3141dc06f32dd700a9a6471135120338102fa3976b627c697dabf740"
+        }
+      ],
+      "id": "a. k. tamang"
+    },
+    {
+      "name": "W. Zhuang",
+      "entity_type": "Author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "a008230e3141dc06f32dd700a9a6471135120338102fa3976b627c697dabf740"
+        }
+      ],
+      "id": "w. zhuang"
+    },
+    {
+      "name": "X. Shen",
+      "entity_type": "Author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "a008230e3141dc06f32dd700a9a6471135120338102fa3976b627c697dabf740"
+        }
+      ],
+      "id": "x. shen"
+    },
+    {
+      "name": "Renewable Energy Orchestra",
+      "entity_type": "Organization",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "a008230e3141dc06f32dd700a9a6471135120338102fa3976b627c697dabf740"
+        }
+      ],
+      "id": "renewable energy orchestra"
+    },
+    {
+      "name": "Olivares",
+      "entity_type": "author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc"
+        }
+      ],
+      "id": "olivares"
+    },
+    {
+      "name": "Cañizares",
+      "entity_type": "author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc"
+        }
+      ],
+      "id": "cañizares"
+    },
+    {
+      "name": "Kazerani",
+      "entity_type": "author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc"
+        }
+      ],
+      "id": "kazerani"
+    },
+    {
+      "name": "Miller",
+      "entity_type": "author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc"
+        }
+      ],
+      "id": "miller"
+    },
+    {
+      "name": "Kathirgamanathan",
+      "entity_type": "author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc"
+        }
+      ],
+      "id": "kathirgamanathan"
+    },
+    {
+      "name": "Picchetti",
+      "entity_type": "author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc"
+        }
+      ],
+      "id": "picchetti"
+    },
+    {
+      "name": "Lee",
+      "entity_type": "author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc"
+        }
+      ],
+      "id": "lee"
+    },
+    {
+      "name": "Johansson",
+      "entity_type": "author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc"
+        }
+      ],
+      "id": "johansson"
+    },
+    {
+      "name": "Low",
+      "entity_type": "author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc"
+        }
+      ],
+      "id": "low"
+    },
+    {
+      "name": "Khodaei",
+      "entity_type": "author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc"
+        }
+      ],
+      "id": "khodaei"
+    },
+    {
+      "name": "Chen",
+      "entity_type": "author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc"
+        }
+      ],
+      "id": "chen"
+    },
+    {
+      "name": "Guestrin",
+      "entity_type": "author",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+          "page_number": 6,
+          "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc"
+        }
+      ],
+      "id": "guestrin"
+    },
+    {
+      "name": "ADITYA RADHAKRISHNA",
+      "entity_type": "NAME",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+          "page_number": 1,
+          "chunk_id": "9885c644786d6b5ef52868f1fbd50051a27ffed3316ab8f48f0378b3d16b12d5"
+        }
+      ],
+      "id": "aditya radhakrishna"
+    },
+    {
+      "name": "Bengaluru",
+      "entity_type": "LOCATION",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+          "page_number": 1,
+          "chunk_id": "9885c644786d6b5ef52868f1fbd50051a27ffed3316ab8f48f0378b3d16b12d5"
+        }
+      ],
+      "id": "bengaluru"
+    },
+    {
+      "name": "India",
+      "entity_type": "LOCATION",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+          "page_number": 1,
+          "chunk_id": "9885c644786d6b5ef52868f1fbd50051a27ffed3316ab8f48f0378b3d16b12d5"
+        }
+      ],
+      "id": "india"
+    },
+    {
+      "name": "MS Ramaiah Institute of Technology",
+      "entity_type": "ORGANIZATION",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+          "page_number": 1,
+          "chunk_id": "9885c644786d6b5ef52868f1fbd50051a27ffed3316ab8f48f0378b3d16b12d5"
+        }
+      ],
+      "id": "ms ramaiah institute of technology"
+    },
+    {
+      "name": "Oxford PU College",
+      "entity_type": "ORGANIZATION",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+          "page_number": 1,
+          "chunk_id": "9885c644786d6b5ef52868f1fbd50051a27ffed3316ab8f48f0378b3d16b12d5"
+        }
+      ],
+      "id": "oxford pu college"
+    },
+    {
+      "name": "The Brigade School",
+      "entity_type": "ORGANIZATION",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+          "page_number": 1,
+          "chunk_id": "9885c644786d6b5ef52868f1fbd50051a27ffed3316ab8f48f0378b3d16b12d5"
+        }
+      ],
+      "id": "the brigade school"
+    },
+    {
+      "name": "PUC",
+      "entity_type": "ORGANIZATION",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+          "page_number": 1,
+          "chunk_id": "9885c644786d6b5ef52868f1fbd50051a27ffed3316ab8f48f0378b3d16b12d5"
+        }
+      ],
+      "id": "puc"
+    },
+    {
+      "name": "B.E.",
+      "entity_type": "EDUCATION",
+      "description": "",
+      "sources": [
+        {
+          "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+          "page_number": 1,
+          "chunk_id": "9885c644786d6b5ef52868f1fbd50051a27ffed3316ab8f48f0378b3d16b12d5"
+        }
+      ],
+      "id": "b.e."
+    }
+  ],
+  "edges": [
+    {
+      "relation": "Uses",
+      "description": "",
+      "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "renewable energy orchestrator",
+      "target": "tou tariffs",
+      "key": 0
+    },
+    {
+      "relation": "Influences",
+      "description": "",
+      "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "renewable energy orchestrator",
+      "target": "ev load",
+      "key": 0
+    },
+    {
+      "relation": "Affects",
+      "description": "",
+      "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "renewable energy orchestrator",
+      "target": "monthly peak demand charges",
+      "key": 0
+    },
+    {
+      "relation": "Applies",
+      "description": "",
+      "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "point forecasting",
+      "target": "renewable energy orchestrator",
+      "key": 0
+    },
+    {
+      "relation": "SolvesProblem",
+      "description": "",
+      "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "closed-loop mpc",
+      "target": "renewable energy orchestrator",
+      "key": 0
+    },
+    {
+      "relation": "cannot_be_cited_as_strictly_cheaper_than",
+      "description": "",
+      "chunk_id": "134396405f552fc9cbc55a3d0046fcfc58c7542b635d1d04b1fabfdcffe00684",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 4,
+      "source": "closed-loop mpc",
+      "target": "mpc",
+      "key": 0
+    },
+    {
+      "relation": "applies to",
+      "description": "",
+      "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "closed-loop mpc",
+      "target": "robust scenarios",
+      "key": 0
+    },
+    {
+      "relation": "Uses",
+      "description": "",
+      "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "receding horizon",
+      "target": "renewable energy orchestrator",
+      "key": 0
+    },
+    {
+      "relation": "Integrates",
+      "description": "",
+      "chunk_id": "95fcf9ff4b42a2feee19d51e85135321e908984478b25e10db955e170337c788",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "operator-facing llm",
+      "target": "renewable energy orchestrator",
+      "key": 0
+    },
+    {
+      "relation": "outperforms",
+      "description": "",
+      "chunk_id": "4c43cde6d4ecad403d5a0e027acd84caebb5972eb5f222f24b72ee5be6550878",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "xgboost",
+      "target": "solar",
+      "key": 0
+    },
+    {
+      "relation": "outperforms",
+      "description": "",
+      "chunk_id": "4c43cde6d4ecad403d5a0e027acd84caebb5972eb5f222f24b72ee5be6550878",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "xgboost",
+      "target": "building framework",
+      "key": 0
+    },
+    {
+      "relation": "under-performs",
+      "description": "",
+      "chunk_id": "4c43cde6d4ecad403d5a0e027acd84caebb5972eb5f222f24b72ee5be6550878",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "xgboost",
+      "target": "ev",
+      "key": 0
+    },
+    {
+      "relation": "examined",
+      "description": "",
+      "chunk_id": "4c43cde6d4ecad403d5a0e027acd84caebb5972eb5f222f24b72ee5be6550878",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "conformal prediction",
+      "target": "acn",
+      "key": 0
+    },
+    {
+      "relation": "examined",
+      "description": "",
+      "chunk_id": "4c43cde6d4ecad403d5a0e027acd84caebb5972eb5f222f24b72ee5be6550878",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "conformal prediction",
+      "target": "large language models",
+      "key": 0
+    },
+    {
+      "relation": "result of",
+      "description": "",
+      "chunk_id": "1e7be2d2ab76a1eb3d98f9832fab201efff8a2e96edd5fd61442cdd42d1257eb",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "forecasted values",
+      "target": "schedule",
+      "key": 0
+    },
+    {
+      "relation": "leads to",
+      "description": "",
+      "chunk_id": "1e7be2d2ab76a1eb3d98f9832fab201efff8a2e96edd5fd61442cdd42d1257eb",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "schedule",
+      "target": "penalties",
+      "key": 0
+    },
+    {
+      "relation": "input for",
+      "description": "",
+      "chunk_id": "1e7be2d2ab76a1eb3d98f9832fab201efff8a2e96edd5fd61442cdd42d1257eb",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 1,
+      "source": "constraint satisfaction",
+      "target": "uncertainty set",
+      "key": 0
+    },
+    {
+      "relation": "modelled_in",
+      "description": "",
+      "chunk_id": "5159a7e0ac653ae6aaf4fb4eeb79f576dd999cf229b3b5e31954b7407ec7dde8",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 2,
+      "source": "bess",
+      "target": "san jose, ca",
+      "key": 0
+    },
+    {
+      "relation": "eligible for forecast",
+      "description": "",
+      "chunk_id": "f9ff89e18e9012c9db8876ba3ba3c61495b9aaeb5c4b08044180909e99ae3182",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 2,
+      "source": "2,545",
+      "target": "2,196",
+      "key": 0
+    },
+    {
+      "relation": "prediction pairs generated",
+      "description": "",
+      "chunk_id": "f9ff89e18e9012c9db8876ba3ba3c61495b9aaeb5c4b08044180909e99ae3182",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 2,
+      "source": "2,196",
+      "target": "52,505",
+      "key": 0
+    },
+    {
+      "relation": "eligible for forecast",
+      "description": "",
+      "chunk_id": "f9ff89e18e9012c9db8876ba3ba3c61495b9aaeb5c4b08044180909e99ae3182",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 2,
+      "source": "2,184",
+      "target": "2,196",
+      "key": 0
+    },
+    {
+      "relation": "domain",
+      "description": "",
+      "chunk_id": "df257c06d8c9bc0d10b3d166462888a6816d67aa7238e67cc472594e4c3b83d2",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 3,
+      "source": "fig. 4",
+      "target": "pvdaq",
+      "key": 0
+    },
+    {
+      "relation": "domain",
+      "description": "",
+      "chunk_id": "df257c06d8c9bc0d10b3d166462888a6816d67aa7238e67cc472594e4c3b83d2",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 3,
+      "source": "fig. 4",
+      "target": "bdg2",
+      "key": 0
+    },
+    {
+      "relation": "domain",
+      "description": "",
+      "chunk_id": "df257c06d8c9bc0d10b3d166462888a6816d67aa7238e67cc472594e4c3b83d2",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 3,
+      "source": "fig. 4",
+      "target": "acn",
+      "key": 0
+    },
+    {
+      "relation": "software_used",
+      "description": "",
+      "chunk_id": "df257c06d8c9bc0d10b3d166462888a6816d67aa7238e67cc472594e4c3b83d2",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 3,
+      "source": "fig. 4",
+      "target": "highs",
+      "key": 0
+    },
+    {
+      "relation": "software_used",
+      "description": "",
+      "chunk_id": "df257c06d8c9bc0d10b3d166462888a6816d67aa7238e67cc472594e4c3b83d2",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 3,
+      "source": "fig. 4",
+      "target": "pyomo",
+      "key": 0
+    },
+    {
+      "relation": "less than or equal to",
+      "description": "",
+      "chunk_id": "22637941fd4ae9480b460b197f0b8dadae2c579de784b41c2cd38e15e02d9b4e",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 3,
+      "source": "𝑃ୡ୦,௧",
+      "target": "𝑃୰ୟ୲ୣୢ",
+      "key": 0
+    },
+    {
+      "relation": "caused_by",
+      "description": "",
+      "chunk_id": "134396405f552fc9cbc55a3d0046fcfc58c7542b635d1d04b1fabfdcffe00684",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 4,
+      "source": "execution policy disparity",
+      "target": "degradation cost",
+      "key": 0
+    },
+    {
+      "relation": "use",
+      "description": "",
+      "chunk_id": "134396405f552fc9cbc55a3d0046fcfc58c7542b635d1d04b1fabfdcffe00684",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 4,
+      "source": "open-loop day-ahead controllers",
+      "target": "soft grid balancing",
+      "key": 0
+    },
+    {
+      "relation": "apply",
+      "description": "",
+      "chunk_id": "134396405f552fc9cbc55a3d0046fcfc58c7542b635d1d04b1fabfdcffe00684",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 4,
+      "source": "open-loop day-ahead controllers",
+      "target": "500 kw cap",
+      "key": 0
+    },
+    {
+      "relation": "Associated Cost",
+      "description": "",
+      "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 4,
+      "source": "deterministic mpc",
+      "target": "energy consumption",
+      "key": 0
+    },
+    {
+      "relation": "Associated Cost",
+      "description": "",
+      "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 4,
+      "source": "deterministic mpc",
+      "target": "demand",
+      "key": 0
+    },
+    {
+      "relation": "Associated Cost",
+      "description": "",
+      "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 4,
+      "source": "deterministic mpc",
+      "target": "degradation",
+      "key": 0
+    },
+    {
+      "relation": "Performed Action",
+      "description": "",
+      "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 4,
+      "source": "deterministic mpc",
+      "target": "shedding",
+      "key": 0
+    },
+    {
+      "relation": "Associated Cost",
+      "description": "",
+      "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 4,
+      "source": "robust mpc",
+      "target": "energy consumption",
+      "key": 0
+    },
+    {
+      "relation": "Associated Cost",
+      "description": "",
+      "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 4,
+      "source": "robust mpc",
+      "target": "demand",
+      "key": 0
+    },
+    {
+      "relation": "Associated Cost",
+      "description": "",
+      "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 4,
+      "source": "robust mpc",
+      "target": "degradation",
+      "key": 0
+    },
+    {
+      "relation": "Performed Action",
+      "description": "",
+      "chunk_id": "3ab94394b81e1666e900afb040c6ab27456ce87f5cd6025aa88dd23a9811ed6d",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 4,
+      "source": "robust mpc",
+      "target": "shedding",
+      "key": 0
+    },
+    {
+      "relation": "Comparison",
+      "description": "",
+      "chunk_id": "1c09cf2c291ac54ce8c093b305bdc7e820cdcdd63eef0a3258d4789da7b493cb",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 4,
+      "source": "receding horizon (hard)",
+      "target": "robust mpc",
+      "key": 0
+    },
+    {
+      "relation": "is compared with",
+      "description": "",
+      "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "static conformal mpc",
+      "target": "static conformal mpc",
+      "key": 0
+    },
+    {
+      "relation": "has no load shedding cost",
+      "description": "",
+      "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "static conformal mpc",
+      "target": "static conformal mpc",
+      "key": 1
+    },
+    {
+      "relation": "has no load shedding cost during all 30 days",
+      "description": "",
+      "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "static conformal mpc",
+      "target": "static conformal mpc",
+      "key": 2
+    },
+    {
+      "relation": "has no load shedding cost during all 30 days",
+      "description": "",
+      "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "static conformal mpc",
+      "target": "static conformal mpc",
+      "key": 3
+    },
+    {
+      "relation": "is compared with",
+      "description": "",
+      "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "static conformal mpc",
+      "target": "rolling conformal mpc",
+      "key": 0
+    },
+    {
+      "relation": "is compared with",
+      "description": "",
+      "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "rolling conformal mpc",
+      "target": "rolling conformal mpc",
+      "key": 0
+    },
+    {
+      "relation": "has no load shedding cost",
+      "description": "",
+      "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "rolling conformal mpc",
+      "target": "rolling conformal mpc",
+      "key": 1
+    },
+    {
+      "relation": "has no load shedding cost during all 30 days",
+      "description": "",
+      "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "rolling conformal mpc",
+      "target": "rolling conformal mpc",
+      "key": 2
+    },
+    {
+      "relation": "has no load shedding cost during all 30 days",
+      "description": "",
+      "chunk_id": "ecf99ad28118e3b270e57f4a820605d8dde6a6f0dda93b5ca6ab30881fd651fa",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "rolling conformal mpc",
+      "target": "rolling conformal mpc",
+      "key": 3
+    },
+    {
+      "relation": "applies to",
+      "description": "",
+      "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "pch,t,s",
+      "target": "robust scenarios",
+      "key": 0
+    },
+    {
+      "relation": "applied to",
+      "description": "",
+      "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "fault-injection suite",
+      "target": "shared_schedule",
+      "key": 0
+    },
+    {
+      "relation": "related to",
+      "description": "",
+      "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "shared_schedule",
+      "target": "anticipativity",
+      "key": 0
+    },
+    {
+      "relation": "related to",
+      "description": "",
+      "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "anticipativity",
+      "target": "robust scenarios",
+      "key": 0
+    },
+    {
+      "relation": "applied to",
+      "description": "",
+      "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "pydantic validation",
+      "target": "shared_schedule",
+      "key": 0
+    },
+    {
+      "relation": "applied to",
+      "description": "",
+      "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "pydantic validation",
+      "target": "unit tests",
+      "key": 0
+    },
+    {
+      "relation": "applies to",
+      "description": "",
+      "chunk_id": "5879e22d567b25a18044b2657027fcac68f45e761e14cec286af5e722bae15f2",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 5,
+      "source": "unit tests",
+      "target": "pydantic validation",
+      "key": 0
+    },
+    {
+      "relation": "PublishedIn",
+      "description": "",
+      "chunk_id": "a008230e3141dc06f32dd700a9a6471135120338102fa3976b627c697dabf740",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 6,
+      "source": "linear efficiency & fixed degradation",
+      "target": "ieee trans. smart grid",
+      "key": 0
+    },
+    {
+      "relation": "co-author",
+      "description": "",
+      "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 6,
+      "source": "olivares",
+      "target": "cañizares",
+      "key": 0
+    },
+    {
+      "relation": "co-author",
+      "description": "",
+      "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 6,
+      "source": "olivares",
+      "target": "kazerani",
+      "key": 0
+    },
+    {
+      "relation": "co-author",
+      "description": "",
+      "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 6,
+      "source": "miller",
+      "target": "kathirgamanathan",
+      "key": 0
+    },
+    {
+      "relation": "co-author",
+      "description": "",
+      "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 6,
+      "source": "miller",
+      "target": "picchetti",
+      "key": 0
+    },
+    {
+      "relation": "co-author",
+      "description": "",
+      "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 6,
+      "source": "lee",
+      "target": "johansson",
+      "key": 0
+    },
+    {
+      "relation": "co-author",
+      "description": "",
+      "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 6,
+      "source": "lee",
+      "target": "low",
+      "key": 0
+    },
+    {
+      "relation": "co-author",
+      "description": "",
+      "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 6,
+      "source": "khodaei",
+      "target": "olivares",
+      "key": 0
+    },
+    {
+      "relation": "co-author",
+      "description": "",
+      "chunk_id": "872c4b3c30e6838bb768deb4b38367fb108fd5f9e48d2114a0d1bb13adc478cc",
+      "document_id": "874c19bdae23d6015f2c54ad6b2ca1e5f1f88ce144c5fc24fd711524441d3489",
+      "page_number": 6,
+      "source": "khodaei",
+      "target": "cañizares",
+      "key": 0
+    },
+    {
+      "relation": "LIVES_IN",
+      "description": "",
+      "chunk_id": "9885c644786d6b5ef52868f1fbd50051a27ffed3316ab8f48f0378b3d16b12d5",
+      "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+      "page_number": 1,
+      "source": "aditya radhakrishna",
+      "target": "bengaluru",
+      "key": 0
+    },
+    {
+      "relation": "LOCATED_IN",
+      "description": "",
+      "chunk_id": "9885c644786d6b5ef52868f1fbd50051a27ffed3316ab8f48f0378b3d16b12d5",
+      "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+      "page_number": 1,
+      "source": "aditya radhakrishna",
+      "target": "india",
+      "key": 0
+    },
+    {
+      "relation": "STUDIED_AT",
+      "description": "",
+      "chunk_id": "9885c644786d6b5ef52868f1fbd50051a27ffed3316ab8f48f0378b3d16b12d5",
+      "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+      "page_number": 1,
+      "source": "aditya radhakrishna",
+      "target": "ms ramaiah institute of technology",
+      "key": 0
+    },
+    {
+      "relation": "ATTENDED",
+      "description": "",
+      "chunk_id": "9885c644786d6b5ef52868f1fbd50051a27ffed3316ab8f48f0378b3d16b12d5",
+      "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+      "page_number": 1,
+      "source": "aditya radhakrishna",
+      "target": "oxford pu college",
+      "key": 0
+    },
+    {
+      "relation": "ATTENDED",
+      "description": "",
+      "chunk_id": "9885c644786d6b5ef52868f1fbd50051a27ffed3316ab8f48f0378b3d16b12d5",
+      "document_id": "cf799a076669328b12512411021413685ebab39f6082ecf36bea27dde459f3dd",
+      "page_number": 1,
+      "source": "aditya radhakrishna",
+      "target": "the brigade school",
+      "key": 0
+    }
+  ]
+}
